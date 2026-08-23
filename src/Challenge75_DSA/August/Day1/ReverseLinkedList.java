@@ -11,7 +11,7 @@ public class ReverseLinkedList {
       ListNode(int val) { this.val = val; }
       ListNode(int val, ListNode next) { this.val = val; this.next = next; }
   }
-
+//please do your self
 class Solution {
     public ListNode reverseList(ListNode head) {
         ListNode prev = null;
