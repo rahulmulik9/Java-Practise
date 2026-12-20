@@ -3,6 +3,7 @@ package Challenge75.Day10;
 //today id dec 20 ,2026
 //you havent started the study yet
 //What you gonna do
+//you have to study to switch
 import java.util.Arrays;
 
 /*
