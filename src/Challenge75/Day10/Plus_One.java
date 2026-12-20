@@ -5,6 +5,7 @@ package Challenge75.Day10;
 //What you gonna do
 //you have to study to switch
 //other wise there is no way to get the iphone
+//please study  at least small day
 import java.util.Arrays;
 
 /*
