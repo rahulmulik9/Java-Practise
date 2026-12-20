@@ -4,6 +4,7 @@ package Challenge75.Day10;
 //you havent started the study yet
 //What you gonna do
 //you have to study to switch
+//other wise there is no way to get the iphone
 import java.util.Arrays;
 
 /*
